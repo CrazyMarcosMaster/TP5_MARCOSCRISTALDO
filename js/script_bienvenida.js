@@ -1,24 +1,24 @@
 document.addEventListener('DOMContentLoaded', () => {
-    // Solo ejecutar en index.html
-    if (!window.location.pathname.endsWith("index.html") && window.location.pathname !== "/") return;
-
     const nombreMostrado = document.getElementById('nombreMostrado');
+
+    // Ejecutar solo si estamos en index.html o en la raíz
+    if (!nombreMostrado) return;
 
     // Revisar si ya hay un nombre guardado en la sesión
     let nombreCompleto = sessionStorage.getItem('nombreCompleto') || '';
 
-    if(!nombreCompleto){
+    if (!nombreCompleto) {
         let nombre = '';
         let apellido = '';
 
-        while(!nombre){
+        while (!nombre) {
             nombre = prompt("Ingrese su nombre:")?.trim() || '';
-            if(!nombre) alert("El nombre no puede estar vacío.");
+            if (!nombre) alert("El nombre no puede estar vacío.");
         }
 
-        while(!apellido){
+        while (!apellido) {
             apellido = prompt("Ingrese su apellido:")?.trim() || '';
-            if(!apellido) alert("El apellido no puede estar vacío.");
+            if (!apellido) alert("El apellido no puede estar vacío.");
         }
 
         nombreCompleto = `${nombre} ${apellido}`;
@@ -26,8 +26,6 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // Mostrar el saludo con estilo moderno
-    if(nombreMostrado){
-        nombreMostrado.textContent = `¡Bienvenido, ${nombreCompleto}!`;
-        nombreMostrado.classList.add("fade-in");
-    }
+    nombreMostrado.textContent = `¡Bienvenido, ${nombreCompleto}!`;
+    nombreMostrado.classList.add("fade-in");
 });
