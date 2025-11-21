@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Examen de Informática</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<div class="form-container slide-up">
+    <div class="form-header">
+        <img src="../statics/images/examen.png" alt="Examen" class="form-icon">
+        <h2>Examen de Informática</h2>
+    </div>
+
+    <form id="formExamen" autocomplete="on">
+        <p>1. ¿Cuál es el lenguaje de programación más usado?</p>
+        <select name="p1" required>
+            <option value="" disabled selected>Seleccione una opción</option>
+            <option value="Python">Python</option>
+            <option value="Java">Java</option>
+            <option value="C++">C++</option>
+            <option value="Ruby">Ruby</option>
+        </select>
+
+        <p>2. ¿El hardware es la parte física de un computador?</p>
+        <select name="p2" required>
+            <option value="" disabled selected>Seleccione una opción</option>
+            <option value="Verdadero">Verdadero</option>
+            <option value="Falso">Falso</option>
+        </select>
+
+        <p>3. ¿Qué es HTML?</p>
+        <input type="text" name="p3" placeholder="Respuesta corta" required autocomplete="off">
+
+        <p>4. ¿Qué significa CPU?</p>
+        <select name="p4" required>
+            <option value="" disabled selected>Seleccione una opción</option>
+            <option value="Central Processing Unit">Central Processing Unit</option>
+            <option value="Central Process Unit">Central Process Unit</option>
+            <option value="Computer Processing Unit">Computer Processing Unit</option>
+        </select>
+
+        <p>5. ¿El sistema operativo es un software?</p>
+        <select name="p5" required>
+            <option value="" disabled selected>Seleccione una opción</option>
+            <option value="Verdadero">Verdadero</option>
+            <option value="Falso">Falso</option>
+        </select>
+
+        <button type="submit">Enviar</button>
+    </form>
+
+    <div id="msj-examen" class="mensaje"></div>
+    <button class="inicio" onclick="location.href='../index.html'">Inicio</button>
+</div>
+
+<script src="../js/examen.js"></script>
+</body>
+</html>

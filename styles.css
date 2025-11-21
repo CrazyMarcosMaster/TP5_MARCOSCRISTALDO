@@ -1,0 +1,637 @@
+/* ------------------------------
+   ESTILO GENERAL DEL BODY
+------------------------------ */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #d7d2cc, #304352);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    color: #fff;
+}
+
+/* ------------------------------
+   CONTENEDORES PRINCIPALES
+------------------------------ */
+.container, .form-container, .examen-box {
+    background: #121212;
+    border: 2px solid #000;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 0 0 2px #000, 0 12px 30px rgba(0, 0, 0, 0.5);
+    max-width: 550px;
+    width: 90%;
+    text-align: center;
+    margin: 50px auto;
+    animation: fadeIn 1s ease forwards;
+}
+
+/* ------------------------------
+   CABECERA FORMULARIO CON ICONO
+------------------------------ */
+.form-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.form-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 12px;
+    border: 2px solid #fff;
+    padding: 6px;
+    background: #1a1a1a;
+    transition: 0.4s;
+}
+.form-icon:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 12px #1a73e8;
+}
+
+/* ------------------------------
+   INPUTS Y CAMPOS DE FORMULARIO
+------------------------------ */
+input[type="text"],
+input[type="email"],
+input[type="date"] {
+    width: 90%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 2px solid #fff;
+    background: #1a1a1a;
+    color: #fff;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+input::placeholder {
+    color: #aaa;
+}
+
+input:focus {
+    border-color: #1a73e8;
+    box-shadow: 0 0 10px rgba(26, 115, 232, 0.6);
+    outline: none;
+}
+
+/* ------------------------------
+   GRUPOS DE RADIO Y CHECKBOX
+------------------------------ */
+.radio-group label {
+    display: block;
+    margin: 6px 0;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+/* ------------------------------
+   SUBTÍTULOS Y TEXTOS ADICIONALES
+------------------------------ */
+.subtitulo {
+    font-weight: bold;
+    margin: 12px 0 6px 0;
+}
+
+/* ------------------------------
+   TABLA DETALLES
+------------------------------ */
+#tabla-detalles {
+    width: 100%;
+    margin-top: 15px;
+    border-collapse: collapse;
+    background: #1a1a1a;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+#tabla-detalles th, #tabla-detalles td {
+    padding: 10px;
+    border: 1px solid #fff;
+    text-align: center;
+}
+
+#tabla-detalles th {
+    background: #333;
+}
+
+/* ------------------------------
+   BOTONES
+------------------------------ */
+button {
+    padding: 12px 22px;
+    margin: 8px 6px;
+    border: none;
+    border-radius: 10px;
+    background-color: #1a73e8;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #0a57c7;
+    transform: scale(1.05);
+}
+
+.inicio {
+    background-color: #28a745 !important;
+}
+
+.inicio:hover {
+    background-color: #1e7e34 !important;
+}
+
+/* ------------------------------
+   MENSAJES DE VALIDACIÓN
+------------------------------ */
+.mensaje {
+    margin-top: 12px;
+    font-weight: bold;
+    min-height: 24px;
+    transition: opacity 0.5s ease;
+}
+.mensaje-success {
+    color: #4caf50;
+}
+.mensaje-error {
+    color: #f44336;
+}
+
+/* ------------------------------
+   ANIMACIONES
+------------------------------ */
+.fade-in { animation: fadeIn 1s ease forwards; }
+.slide-up { animation: slideUp 0.8s ease forwards; }
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+    from { transform: translateY(30px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+/* ------------------------------
+   RESPONSIVE
+------------------------------ */
+@media (max-width: 600px) {
+    .container, .form-container, .examen-box {
+        width: 95%;
+        padding: 20px;
+    }
+    .form-icon {
+        width: 50px;
+        height: 50px;
+    }
+    button {
+        width: 100%;
+        margin: 6px 0;
+    }
+    input[type="text"],
+    input[type="email"],
+    input[type="date"] {
+        width: 95%;
+    }
+}
+
+/* ------------------------------
+   SALUDO MODERNO
+------------------------------ */
+#nombreMostrado {
+    padding: 15px 25px;
+    border: 2px solid #000;
+    border-radius: 15px;
+    background: #111;
+    color: #fff;
+    font-size: 1.5rem;
+    display: inline-block;
+    margin-top: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+    transition: all 0.6s ease;
+}
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #d7d2cc, #304352);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    color: #fff;
+}
+
+.container {
+    background: #121212;
+    border: 2px solid #000;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 0 0 2px #000, 0 12px 30px rgba(0,0,0,0.5);
+    max-width: 550px;
+    width: 90%;
+    text-align: center;
+    margin: 50px auto;
+    animation: fadeIn 1s ease forwards;
+}
+
+.botones button {
+    padding: 12px 22px;
+    margin: 8px 6px;
+    border: none;
+    border-radius: 10px;
+    background-color: #1a73e8;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.botones button:hover {
+    background-color: #0a57c7;
+    transform: scale(1.05);
+}
+
+/* Saludo moderno */
+#nombreMostrado {
+    padding: 15px 25px;
+    border: 2px solid #000;
+    border-radius: 15px;
+    background: #111;
+    color: #fff;
+    font-size: 1.5rem;
+    display: inline-block;
+    margin-top: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+    transition: all 0.6s ease;
+}
+
+/* Animaciones */
+.fade-in { animation: fadeIn 1s ease forwards; }
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .container { width: 95%; padding: 20px; }
+    .botones button { width: 100%; margin: 6px 0; }
+}
+/* ------------------------------
+   FORMULARIO MODERNO VERTICAL
+------------------------------ */
+#formInscripcion select,
+#formInscripcion input {
+    width: 100%;
+    padding: 14px 16px;
+    margin: 10px 0;
+    border-radius: 12px;
+    border: 2px solid #444;
+    background: #1f1f1f;
+    color: #fff;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+#formInscripcion input::placeholder,
+#formInscripcion select {
+    color: #aaa;
+}
+
+#formInscripcion input:focus,
+#formInscripcion select:focus {
+    border-color: #0a73e8;
+    box-shadow: 0 0 15px rgba(10, 115, 232, 0.5);
+    outline: none;
+}
+
+/* Botón moderno */
+#formInscripcion button {
+    width: 100%;
+    background: linear-gradient(90deg, #1a73e8, #22c1c3);
+    color: #fff;
+    font-weight: bold;
+    font-size: 16px;
+    border-radius: 12px;
+    padding: 14px 0;
+    margin-top: 15px;
+    border: none;
+    cursor: pointer;
+    transition: 0.4s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+#formInscripcion button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+/* Mensaje de validación moderno */
+.mensaje {
+    font-weight: bold;
+    margin-top: 12px;
+    padding: 10px 15px;
+    border-radius: 10px;
+    font-size: 15px;
+    min-height: 24px;
+    opacity: 0;
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.mensaje-success {
+    color: #fff;
+    background: #4caf50;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.mensaje-error {
+    color: #fff;
+    background: #f44336;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* Encabezado del formulario más moderno */
+.form-header h2 {
+    font-size: 1.8rem;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.form-icon {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    border: 2px solid #fff;
+    padding: 8px;
+    background: linear-gradient(135deg, #1a73e8, #22c1c3);
+    transition: 0.4s;
+}
+
+.form-icon:hover {
+    transform: scale(1.15);
+    box-shadow: 0 0 18px rgba(26, 115, 232, 0.8);
+}
+
+/* Select moderno con flecha custom */
+#courseSelect {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background: #1f1f1f url("data:image/svg+xml;charset=US-ASCII,<svg width='12' height='12' xmlns='http://www.w3.org/2000/svg'><polygon points='0,0 12,0 6,6' fill='white'/></svg>") no-repeat right 16px center;
+    background-size: 12px;
+}
+/* ------------------------------
+   FORMULARIOS MODERNOS UNIFORMES
+------------------------------ */
+.form-container form {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* centra horizontalmente */
+    gap: 15px;           /* espacio uniforme entre campos */
+    width: 100%;
+}
+
+/* Campos de texto y selects */
+.form-container input[type="text"],
+.form-container input[type="email"],
+.form-container input[type="date"],
+.form-container select {
+    width: 90%;           /* ancho uniforme */
+    max-width: 400px;     /* no se haga gigante en pantallas grandes */
+    padding: 14px 16px;
+    margin: 6px 0;        /* espacio entre campos */
+    border-radius: 12px;
+    border: 2px solid #444;
+    background: #1f1f1f;
+    color: #fff;
+    font-size: 16px;
+    text-align: center;   /* texto centrado dentro del campo */
+    transition: all 0.3s ease;
+}
+
+.form-container input::placeholder,
+.form-container select {
+    color: #aaa;
+}
+
+.form-container input:focus,
+.form-container select:focus {
+    border-color: #0a73e8;
+    box-shadow: 0 0 15px rgba(10, 115, 232, 0.5);
+    outline: none;
+}
+
+/* Select con flecha custom */
+.form-container select {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    cursor: pointer;
+    background: #1f1f1f url("data:image/svg+xml;charset=US-ASCII,<svg xmlns='http://www.w3.org/2000/svg' width='10' height='6'><polygon points='0,0 10,0 5,6' fill='white'/></svg>") no-repeat right 16px center;
+    background-size: 10px 6px;
+}
+
+/* Botones modernos */
+.form-container button {
+    width: 90%;
+    max-width: 400px;
+    padding: 14px 0;
+    border-radius: 12px;
+    border: none;
+    background: linear-gradient(90deg, #1a73e8, #22c1c3);
+    color: #fff;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.4s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    margin-top: 10px;
+}
+
+.form-container button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+/* Mensajes modernos */
+.mensaje {
+    font-weight: bold;
+    margin-top: 12px;
+    padding: 10px 15px;
+    border-radius: 10px;
+    font-size: 15px;
+    min-height: 24px;
+    opacity: 0;
+    transition: opacity 0.5s ease, transform 0.5s ease;
+    text-align: center;
+}
+
+.mensaje-success {
+    color: #fff;
+    background: #4caf50;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.mensaje-error {
+    color: #fff;
+    background: #f44336;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* Subtítulos */
+.form-container p, .form-container .subtitulo {
+    width: 90%;
+    max-width: 400px;
+    text-align: left;
+    font-weight: 500;
+    margin: 6px 0 4px 0;
+}
+
+/* Contenedor */
+.form-container {
+    padding: 40px 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Responsivo */
+@media (max-width: 600px) {
+    .form-container input[type="text"],
+    .form-container input[type="email"],
+    .form-container select,
+    .form-container button {
+        width: 95%;
+    }
+}
+/* ------------------------------
+   ESTILO GENERAL DEL BODY
+------------------------------ */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #d7d2cc, #304352);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    color: #fff;
+}
+
+/* ------------------------------
+   CONTENEDORES PRINCIPALES
+------------------------------ */
+.container {
+    background: #121212;
+    border: 2px solid #000;
+    border-radius: 16px;
+    padding: 40px 30px;
+    box-shadow: 0 0 0 2px #000, 0 12px 30px rgba(0,0,0,0.5);
+    max-width: 550px;
+    width: 90%;
+    text-align: center;
+    margin: 50px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    animation: fadeIn 1s ease forwards;
+}
+
+/* ------------------------------
+   BOTONES MODERNOS UNIFORMES
+------------------------------ */
+.botones button,
+button.inicio {
+    width: 90%;
+    max-width: 400px;
+    padding: 14px 0;
+    margin: 10px 0;
+    border-radius: 12px;
+    border: none;
+    background: linear-gradient(90deg, #1a73e8, #22c1c3);
+    color: #fff;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.4s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.botones button:hover,
+button.inicio:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+/* ------------------------------
+   MENSAJE MODERNO
+------------------------------ */
+.mensaje {
+    font-weight: bold;
+    margin-top: 12px;
+    padding: 10px 15px;
+    border-radius: 10px;
+    font-size: 15px;
+    min-height: 24px;
+    opacity: 0;
+    transition: opacity 0.5s ease, transform 0.5s ease;
+    text-align: center;
+}
+
+.mensaje-success {
+    color: #fff;
+    background: #4caf50;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.mensaje-error {
+    color: #fff;
+    background: #f44336;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* ------------------------------
+   SALUDO MODERNO
+------------------------------ */
+#nombreMostrado {
+    padding: 15px 25px;
+    border: 2px solid #000;
+    border-radius: 15px;
+    background: #111;
+    color: #fff;
+    font-size: 1.5rem;
+    display: inline-block;
+    margin-top: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+    transition: all 0.6s ease;
+}
+
+/* ------------------------------
+   ANIMACIONES
+------------------------------ */
+.fade-in { animation: fadeIn 1s ease forwards; }
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ------------------------------
+   RESPONSIVE
+------------------------------ */
+@media (max-width: 600px) {
+    .container { width: 95%; padding: 20px; }
+    .botones button,
+    button.inicio { width: 95%; }
+}

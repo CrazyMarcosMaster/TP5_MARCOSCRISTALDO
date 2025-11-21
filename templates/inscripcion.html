@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inscripción</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<div class="form-container slide-up">
+    <div class="form-header">
+        <img src="../statics/images/signup.png" alt="Inscripción" class="form-icon">
+        <h2>Formulario de Inscripción</h2>
+    </div>
+
+    <form id="formInscripcion" autocomplete="on">
+        <input type="text" id="first" placeholder="Nombre" required autocomplete="given-name">
+        <input type="text" id="last" placeholder="Apellido" required autocomplete="family-name">
+        <input type="email" id="email" placeholder="Correo electrónico" required autocomplete="email">
+
+        <p class="subtitulo">Seleccione un curso:</p>
+        <select id="courseSelect" required>
+            <option value="">-- Seleccione un curso --</option>
+            <option value="Python">Python</option>
+            <option value="SQL">SQL</option>
+            <option value="Java">Java</option>
+            <option value="CSS">CSS</option>
+        </select>
+
+        <button type="submit">Registrar</button>
+    </form>
+
+    <div id="msj-inscripcion" class="mensaje"></div>
+    <button class="inicio" onclick="location.href='../index.html'">Inicio</button>
+</div>
+
+<script src="../js/inscripcion.js"></script>
+</body>
+</html>
